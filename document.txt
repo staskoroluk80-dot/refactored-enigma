@@ -1,0 +1,14 @@
+Створіть токен доступу:
+
+Зайдіть в Settings → Developer settings → Personal access tokens → Tokens (classic)
+
+Натисніть "Generate new token (classic)"
+
+Виберіть термін дії
+
+Виберіть права доступу:
+
+✅ repo (повний доступ до репозиторіїв)
+
+✅ workflow (якщо потрібно оновлювати GitHub Actions)
+
